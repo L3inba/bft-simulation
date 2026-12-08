@@ -103,26 +103,8 @@ Avec n = 4 et un seul byzantin, les 3 nœuds honnêtes suffisent toujours à att
 
 *Ajouter ici des captures d'écran de la sortie console et de Mongo Express (collection `blocks`, champ `committed: true`).*
 
-## 8. Limites
-
-- Simulation séquentielle dans un seul processus : pas de vrais nœuds, pas de réseau, pas de latence.
-- Un seul tour de consensus, sans changement de vue (PBFT) ni nouveau round (Tendermint).
-- Comportement byzantin limité à un vote aléatoire d'un nœud fixe.
-- Pas de signatures ni de vérification cryptographique des messages.
-- La collection `messages` n'est pas encore alimentée.
-
-## 9. Perspectives
-
-- Paramétrer `n` et `f` et mesurer le taux de réussite sur plusieurs exécutions.
-- Enregistrer chaque vote dans la collection `messages`.
-- Simuler la défaillance du primaire et le changement de vue.
-
-## 10. Références
-
-1. L. Lamport, R. Shostak, M. Pease, « The Byzantine Generals Problem », *ACM TOPLAS*, vol. 4, no. 3, 1982.
+e, « The Byzantine Generals Problem », *ACM TOPLAS*, vol. 4, no. 3, 1982.
 2. M. Castro, B. Liskov, « Practical Byzantine Fault Tolerance », *OSDI*, 1999.
 3. E. Buchman, J. Kwon, Z. Milosevic, « The latest gossip on BFT consensus », arXiv:1807.04938, 2018.
 
-## 11. Licence
 
-MIT (voir le fichier `LICENSE`).
